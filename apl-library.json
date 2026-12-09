@@ -1,20 +1,20 @@
 {
-  "name": "grpclib",
-  "package": "grpclib",
-  "version": "1.0.0",
-  "title": "مكتبة grpclib — مكتبة grpclib للغة APL للغة APL",
-  "description": "مكتبة grpclib للغة APL. كلمات عربية للغة APL تلف حزمة grpclib.",
-  "entry": "grpclib_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "grpclib"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "grpclib"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-grpclib"
+ "name": "grpclib",
+ "package": "grpclib",
+ "version": "1.0.0",
+ "title": "مكتبة grpclib للغة APL",
+ "description": "مكتبة grpclib للغة APL. كلمات عربية للغة APL تلف حزمة grpclib.",
+ "entry": "grpclib_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "grpclib"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "grpclib"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-grpclib"
 }
