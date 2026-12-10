@@ -3,7 +3,7 @@
  "package": "grpclib",
  "version": "1.0.0",
  "title": "مكتبة grpclib للغة APL",
- "description": "مكتبة grpclib للغة APL. كلمات عربية للغة APL تلف حزمة grpclib.",
+ "description": "تنفيذ gRPC غير المتزامن بأسماء عربية: بروتوكول HTTP/2 وإعداداته.",
  "entry": "grpclib_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
